@@ -157,9 +157,9 @@ const Calendar = ({state, lang, showkingdom, toggleLocalEvents, toggleCancelledE
     let linkstobidlist = ( state.bidlinks
       ?
         <p style={{'textAlign': 'center'}}>
-          <a href="https://drachenwald.sca.org/events/bidlist/" className="btn btn--primary">{strings[lang]['bidList']}</a>{' '}
-          <a href="https://drachenwald.sca.org/events/calendar-add/" className="btn btn--primary">{strings[lang]['addEvent']}</a>{' '}
-          <a href="https://drachenwald.sca.org/events/pastevents/" className="btn btn--primary">{strings[lang]['pastEvents']}</a>
+          <a href="https://drachenwald.org/events/bidlist/" className="btn btn--primary">{strings[lang]['bidList']}</a>{' '}
+          <a href="https://drachenwald.org/events/calendar-add/" className="btn btn--primary">{strings[lang]['addEvent']}</a>{' '}
+          <a href="https://drachenwald.org/events/pastevents/" className="btn btn--primary">{strings[lang]['pastEvents']}</a>
         </p>
       :
         null

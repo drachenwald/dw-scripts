@@ -1,4 +1,4 @@
-const REGNUMURL = 'https://dis.drachenwald.sca.org/data/regnum-officers-box.json';
+const REGNUMURL = 'https://dis.drachenwald.org/data/regnum-officers-box.json';
 
 const OFFICETITLES = {
   'en': [
