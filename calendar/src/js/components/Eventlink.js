@@ -7,7 +7,7 @@ const Eventlink = ({calevent , links , children}) => {
   } else if ( links === 'none' ) {
     return ( <span>{children}</span> );
   } else {
-    return ( <a href={"https://drachenwald.sca.org/events/calendar/#/" + calevent.slug}>{children}</a> );
+    return ( <a href={"https://drachenwald.org/events/calendar/#/" + calevent.slug}>{children}</a> );
   }
 }
 

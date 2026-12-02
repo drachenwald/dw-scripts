@@ -123,7 +123,7 @@ class App extends Component {
     let calurl = ReactDOM.findDOMNode(this).parentNode.getAttribute("calurl");
 
     if ( !calurl ) {
-      calurl = 'https://dis.drachenwald.sca.org/data/calendar.json';
+      calurl = 'https://dis.drachenwald.org/data/calendar.json';
     }
 
     this.fetchretry( calurl );

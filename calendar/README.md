@@ -20,7 +20,7 @@ The minimal code to include the calendar is:
 
 ```html
 <div id="calendar"></div>
-<script type="text/javascript" src="https://scripts.drachenwald.sca.org/calendar/v3.0/calendar.js"></script>
+<script type="text/javascript" src="https://scripts.drachenwald.org/calendar/v3.0/calendar.js"></script>
 ```
 
 You may use additional parameters to customise the display of the calendar.
@@ -32,7 +32,7 @@ For example:
      region="insulae draconis"
      progress="id"
      links="local"></div>
-<script type="text/javascript" src="https://scripts.drachenwald.sca.org/calendar/v3.0/calendar.js"></script>
+<script type="text/javascript" src="https://scripts.drachenwald.org/calendar/v3.0/calendar.js"></script>
 ```
 
 This will display the calendar:
